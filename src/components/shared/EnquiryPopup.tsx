@@ -121,7 +121,7 @@ export default function EnquiryPopup() {
               Academic Session 2027&ndash;28
             </p>
             <p className="text-sm leading-relaxed text-slate-200">
-              Nursery to Grade XII &bull; CBSE Affiliation No. 3630436
+              Nursery to Grade XII
             </p>
           </div>
 

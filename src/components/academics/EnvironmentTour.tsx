@@ -16,7 +16,7 @@ const spaces = [
     photo: scienceLab,
     tag: 'Research & Inquiry',
     title: 'Composite Science Lab',
-    body: 'Precision apparatus adhering to CBSE standards for Physics, Chemistry, and Biology.',
+    body: 'Precision apparatus meeting academic standards for Physics, Chemistry, and Biology.',
   },
   {
     photo: computerLab,

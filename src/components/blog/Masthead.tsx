@@ -53,7 +53,7 @@ export default function Masthead() {
             </span>
             <div className="absolute inset-x-4 bottom-4 flex items-center justify-between text-white">
               <span className="flex items-center gap-1 text-xs">📍 Main Auditorium & STEM Lab Wing</span>
-              <span className="text-xs tracking-[1.2px] uppercase opacity-80">CBSE Curricular Showcase</span>
+              <span className="text-xs tracking-[1.2px] uppercase opacity-80">Curricular Showcase</span>
             </div>
           </div>
 

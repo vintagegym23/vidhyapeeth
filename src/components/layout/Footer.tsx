@@ -91,10 +91,10 @@ export default function Footer() {
               </span>
             </div>
             <p className="pt-2 font-sans text-xs font-semibold tracking-[0.3px] text-accent-light">
-              CBSE Affiliation No. 3630436
+              Karimnagar, Telangana
             </p>
             <p className="max-w-[320px] text-sm leading-[22.75px] tracking-[0.07px] text-footer-text">
-              A CBSE school focused on strong academics, confident communication and
+              A school focused on strong academics, confident communication and
               character&mdash;helping every child grow with purpose.
             </p>
             <p className="font-script text-2xl text-accent">Learning with Purpose.</p>
@@ -177,7 +177,7 @@ export default function Footer() {
               <span className="px-2" aria-hidden>
                 |
               </span>
-              CBSE Affiliation No. 3630436
+              Karimnagar, Telangana
             </p>
             <nav aria-label="Legal and quick links" className="flex flex-wrap items-center gap-x-6 gap-y-2">
               {bottomLinks.map((link) => (
@@ -192,7 +192,7 @@ export default function Footer() {
             </nav>
           </div>
           <p className="text-xs text-footer-text/80">
-            Vidhyapeeth Karimnagar &middot; CBSE School in Karimnagar, Telangana
+            Vidhyapeeth Karimnagar &middot; School in Karimnagar, Telangana
           </p>
         </div>
       </div>

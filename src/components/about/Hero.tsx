@@ -21,11 +21,11 @@ export default function Hero() {
             </span>
           </div>
           <h1 className="font-display text-3xl leading-snug font-bold text-brand sm:text-4xl lg:text-5xl lg:leading-tight lg:tracking-tight">
-            A CBSE School Where Children Learn to Think, Question and{' '}
+            A School Where Children Learn to Think, Question and{' '}
             <span className="text-accent">Grow with Confidence.</span>
           </h1>
           <p className="max-w-xl text-base leading-relaxed text-slate-600">
-            Vidhyapeeth Public School, Karimnagar, combines strong CBSE academics with inquiry based
+            Vidhyapeeth Public School, Karimnagar, combines strong academics with inquiry based
             learning, creativity, communication, and character development to nurture independent
             thinking and confident, capable individuals.
           </p>
@@ -61,7 +61,7 @@ export default function Hero() {
           </div>
           {/* Sits outside the photo cards so the overlapping inset photo can't cover it. */}
           <span className="absolute bottom-6 left-6 z-10 inline-flex items-center gap-1.5 rounded-sm bg-[#001134] px-2 py-1 font-sans text-xs font-semibold tracking-[0.6px] text-white uppercase shadow-lg">
-            Affiliated to CBSE New Delhi
+            Inquiry-Based Learning
           </span>
           <span className="absolute -top-4 left-2 inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1 font-sans text-xs font-semibold text-brand shadow-lg">
             <span className="size-2.5 rounded-full bg-accent" />

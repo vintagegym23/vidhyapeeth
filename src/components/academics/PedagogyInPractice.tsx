@@ -48,7 +48,7 @@ export default function PedagogyInPractice() {
             </div>
             <p className="text-slate-600">
               Learning practices informed by{' '}
-              <span className="font-semibold text-brand">CBSE competency-based education</span> and the
+              <span className="font-semibold text-brand">competency-based education</span> and the
               broader direction of NEP 2020 and the National Curriculum Framework.
             </p>
           </div>

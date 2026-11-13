@@ -28,7 +28,7 @@ const slides: {
   {
     image: studentArrival,
     alt: 'Student in school uniform outside the campus',
-    eyebrow: 'Vidhyapeeth Karimnagar · CBSE School in Karimnagar',
+    eyebrow: 'Vidhyapeeth Karimnagar · The School in Karimnagar',
     heading: 'Learning with Purpose.',
     highlight: 'Growing with Confidence.',
     headingSize: 'text-4xl sm:text-5xl lg:text-[64px]',
@@ -39,7 +39,7 @@ const slides: {
   {
     image: stemLearning,
     alt: 'Students working together on a hands-on classroom project',
-    eyebrow: 'Inquiry-Based Learning at Vidhyapeeth · Purposeful CBSE Education',
+    eyebrow: 'Inquiry-Based Learning at Vidhyapeeth · Purposeful Education',
     heading: 'Beyond Finding Answers.',
     highlight: 'Learning to Ask Better Questions.',
     headingSize: 'text-4xl sm:text-5xl lg:text-[56px]',

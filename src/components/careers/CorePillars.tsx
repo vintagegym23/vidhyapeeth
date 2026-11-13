@@ -5,7 +5,7 @@ const pillars = [
     icon: '📈',
     title: 'Continuous Professional Development',
     description:
-      'Institutional sponsorship for NEP-aligned workshops, CBSE master trainer certifications, and annual curriculum symposiums.',
+      'Institutional sponsorship for NEP-aligned workshops, master trainer certifications, and annual curriculum symposiums.',
     tag: 'Skill Advancement',
   },
   {

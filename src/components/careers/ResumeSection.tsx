@@ -40,8 +40,8 @@ export default function ResumeSection() {
               🛡️
             </span>
             <div>
-              <p className="text-xs font-bold text-brand">CBSE New Delhi Standards</p>
-              <p className="text-xs text-slate-500">Affiliation Code: 3630436 • Karimnagar, Telangana</p>
+              <p className="text-xs font-bold text-brand">Fair Merit-Based Selection</p>
+              <p className="text-xs text-slate-500">Vidhyapeeth Karimnagar • Karimnagar, Telangana</p>
             </div>
           </div>
         </div>

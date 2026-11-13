@@ -1,3 +1,5 @@
+import { disclosureDocuments } from '../../data/disclosureDocuments'
+
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#001134] px-6 py-16 sm:px-10 lg:px-20 lg:py-24">
@@ -10,7 +12,7 @@ export default function Hero() {
               <span className="size-2 rounded-full bg-accent" />
               Compliance &amp; Accountability
             </span>
-            <span className="text-sm text-footer-muted">CBSE Affiliation No. 3630436</span>
+            <span className="text-sm text-footer-muted">Vidhyapeeth Karimnagar</span>
           </div>
           <h1 className="font-display text-4xl font-extrabold tracking-[-1px] text-white sm:text-5xl lg:text-[56px] lg:leading-[1.1]">
             Mandatory Public{' '}
@@ -19,9 +21,8 @@ export default function Hero() {
             </span>
           </h1>
           <p className="max-w-xl text-lg text-[#d9e2ff]">
-            In accordance with CBSE regulatory standards and statutory transparency directives (Affiliation No.
-            3630436), Vidhyapeeth Karimnagar presents certified institutional documentation for academic audits, legal
-            mandates, and parental diligence.
+            In accordance with statutory transparency directives, Vidhyapeeth Karimnagar presents certified
+            institutional documentation for academic audits, legal mandates, and parental diligence.
           </p>
         </div>
 
@@ -33,12 +34,11 @@ export default function Hero() {
             <span className="rounded-sm bg-brand px-2 py-0.5 text-xs font-semibold text-white">2024–25 Verified</span>
           </div>
           <p className="mt-4 font-display text-5xl font-bold text-white">
-            16 / <span className="block">16</span>
+            {disclosureDocuments.length} / <span className="block">{disclosureDocuments.length}</span>
           </p>
           <p className="mt-2 text-sm text-footer-muted">Statutory Instruments Current</p>
           <p className="mt-4 text-xs text-[#dfe8ff]">
-            All documents comply with circular no. CBSE/AFF./CIRCULAR/2021 regulations for institutional
-            transparency.
+            All documents comply with regulations for institutional transparency.
           </p>
         </div>
       </div>

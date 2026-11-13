@@ -33,9 +33,9 @@ const cards = [
   {
     icon: '🛡️',
     tone: 'bg-accent/20',
-    label: 'BOARD RECOGNITION',
-    title: 'Affiliation 3630436',
-    body: 'Central Board of Secondary Education, New Delhi. Validated educational governance standards.',
+    label: 'STATE RECOGNITION',
+    title: 'Recognised School',
+    body: 'School Education Department, Government of Telangana. Validated educational governance standards.',
     linkLabel: null,
     href: null,
   },

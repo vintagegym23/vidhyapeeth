@@ -21,7 +21,7 @@ const stages = [
     dotInner: 'bg-emerald-500',
     title: 'Secondary School',
     tagline: 'Mastery, Application & Readiness',
-    body: 'Conceptual learning and structured assessments that build readiness for CBSE examinations.',
+    body: 'Conceptual learning and structured assessments that build readiness for board examinations.',
   },
 ]
 
@@ -37,11 +37,11 @@ export default function Academics() {
               Academics at Vidhyapeeth Karimnagar
             </span>
             <h2 className="mt-2 font-display text-4xl leading-tight font-extrabold tracking-tight text-brand sm:text-[44px]">
-              CBSE Learning That Builds Understanding, Inquiry and Application
+              Learning That Builds Understanding, Inquiry and Application
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-relaxed text-slate-600">
-            Our CBSE approach goes beyond memorising answers. Through inquiry, discussions,
+            Our approach goes beyond memorising answers. Through inquiry, discussions,
             projects and experiments, students build strong foundations, curiosity and
             problem-solving ability.
           </p>

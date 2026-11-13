@@ -18,7 +18,7 @@ export default function Gallery() {
         <AdmissionsBanner
           eyebrow="Admissions Open for AY 2027–28"
           heading="Be Part of These Cherished Memories."
-          body="Give your child the gift of world-class CBSE learning, expansive athletic fields, and nurturing mentor relationships in Karimnagar."
+          body="Give your child the gift of world-class learning, expansive athletic fields, and nurturing mentor relationships in Karimnagar."
           secondaryLabel="Enquire via Desk"
           secondaryTo="/enquiry"
         />

@@ -15,10 +15,10 @@ export default function AboutScrapbook() {
             </span>
           </div>
           <h2 className="font-display text-4xl leading-tight font-extrabold tracking-tight text-brand sm:text-[44px]">
-            A CBSE School Where Children Think, Question and Grow.
+            A School Where Children Think, Question and Grow.
           </h2>
           <p className="text-lg leading-relaxed text-slate-600">
-            Meaningful learning goes beyond memorising answers. Alongside strong CBSE academics, we
+            Meaningful learning goes beyond memorising answers. Alongside strong academics, we
             nurture communication, creativity and character&mdash;while ensuring every child is{' '}
             <strong className="font-semibold text-brand">known, guided and encouraged to progress</strong>.
           </p>

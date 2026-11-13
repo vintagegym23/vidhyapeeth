@@ -11,7 +11,7 @@ const pillars = [
   },
   {
     title: 'Strong Academic Foundations',
-    body: 'Concept-focused CBSE learning builds knowledge students can understand, apply and carry forward.',
+    body: 'Concept-focused learning builds knowledge students can understand, apply and carry forward.',
   },
   {
     title: 'Confident Communication',
@@ -49,11 +49,11 @@ export default function InstitutionalStory() {
           <p className="text-base leading-relaxed text-slate-600">
             Established in Karimnagar in 2013, formerly operating as Academic Heights Public School,
             the institution now continues its journey as Vidhyapeeth Public School with a renewed
-            focus on purposeful CBSE education, inquiry-based learning and confident student
+            focus on purposeful education, inquiry-based learning and confident student
             development.
           </p>
           <p className="text-base leading-relaxed text-slate-600">
-            As a CBSE-affiliated school in Karimnagar, Vidhyapeeth combines strong academic
+            As a school in Karimnagar, Vidhyapeeth combines strong academic
             foundations with opportunities to question, explore, communicate and apply what students
             learn, building deeper understanding, independent thinking, creativity and character
             rather than relying only on memorisation.

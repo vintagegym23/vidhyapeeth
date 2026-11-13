@@ -74,7 +74,7 @@ export default function FlagshipInitiatives() {
 
           <div className="flex flex-col justify-center gap-2 rounded-2xl bg-brand p-6 text-white shadow-lg">
             <p className="font-sans text-xs font-bold tracking-[0.6px] text-accent uppercase">
-              CBSE National Laurels
+              National Laurels
             </p>
             <p className="font-display text-lg font-bold">
               Consistently ranked Top in North Telangana.

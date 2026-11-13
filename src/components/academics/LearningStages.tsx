@@ -12,7 +12,7 @@ const stages = [
   {
     stage: 'Secondary School',
     title: 'Mastery, Application & Readiness',
-    body: 'Structured academic learning, regular assessment and application-focused preparation help students strengthen conceptual understanding and prepare confidently for CBSE examinations and future learning.',
+    body: 'Structured academic learning, regular assessment and application-focused preparation help students strengthen conceptual understanding and prepare confidently for board examinations and future learning.',
   },
 ]
 

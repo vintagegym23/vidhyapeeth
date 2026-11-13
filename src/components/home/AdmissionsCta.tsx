@@ -39,7 +39,7 @@ export default function AdmissionsCta() {
           <ContactButtons tone="dark" />
           <SocialLinks tone="dark" />
           <p className="pt-2 text-xs text-slate-300">
-            CBSE Affiliation No. 3630436 &middot; Karimnagar, Telangana
+            Karimnagar, Telangana
           </p>
         </div>
       </div>

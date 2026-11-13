@@ -17,7 +17,6 @@ export default function EnquirySection() {
           <div className="flex flex-col gap-3 rounded-lg bg-brand p-6 text-white shadow-lg">
             <h3 className="font-display text-xl font-semibold">Institution Credentials</h3>
             {[
-              ['CBSE Board Affiliation', 'No. 3630436'],
               ['Direct Admissions Line', PHONE_DISPLAY],
               ['WhatsApp Admissions', PHONE_DISPLAY],
               ['Official Desk Email', 'ahps5103@academicheights.in'],

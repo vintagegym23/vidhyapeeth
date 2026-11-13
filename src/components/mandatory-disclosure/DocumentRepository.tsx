@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { disclosureDocuments, type DisclosureCategory } from '../../data/disclosureDocuments'
+import { disclosureDocuments, disclosureHref, type DisclosureCategory } from '../../data/disclosureDocuments'
 import SectionHeading from '../ui/SectionHeading'
 
 type Filter = 'All' | DisclosureCategory
@@ -91,15 +91,18 @@ export default function DocumentRepository() {
                   </div>
                 </div>
                 <div className="mt-7 border-t border-[#f0f3ff] pt-4">
-                  <button
-                    type="button"
-                    className={`flex items-center gap-1 text-sm font-semibold ${
+                  <a
+                    href={disclosureHref(doc)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${doc.isVideo ? 'Stream' : 'View or download'} ${doc.title}${doc.isVideo ? '' : ' (PDF)'}`}
+                    className={`flex w-fit items-center gap-1 text-sm font-semibold hover:underline ${
                       doc.isVideo ? 'text-[#765b00]' : 'text-brand'
                     }`}
                   >
                     {doc.isVideo ? 'STREAM INSPECTION VIDEO' : 'VIEW / DOWNLOAD PDF'}
                     <span aria-hidden>→</span>
-                  </button>
+                  </a>
                 </div>
               </article>
             ))}

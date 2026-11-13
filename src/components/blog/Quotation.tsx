@@ -15,7 +15,7 @@ export default function Quotation() {
               the moral courage to investigate, the empathy to collaborate, and the passion to build.&rdquo;
             </blockquote>
             <p className="pt-1 text-sm text-slate-500">
-              Published in Vidhyapeeth Quarterly Digest • Affiliated to CBSE New Delhi (No. 3630436)
+              Published in Vidhyapeeth Quarterly Digest
             </p>
           </div>
 
@@ -34,7 +34,7 @@ export default function Quotation() {
                 🏅
               </span>
               <div>
-                <p className="font-display text-lg font-bold text-brand">CBSE Merit Honors</p>
+                <p className="font-display text-lg font-bold text-brand">Merit Honors</p>
                 <p className="text-xs text-slate-600">District Recognition Karimnagar</p>
               </div>
             </div>

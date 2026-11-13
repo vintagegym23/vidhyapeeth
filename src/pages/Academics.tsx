@@ -16,8 +16,8 @@ import { usePageMeta } from '../hooks/usePageMeta'
 
 export default function Academics() {
   usePageMeta(
-    'Academics & CBSE Curriculum | Vidhyapeeth Public School Karimnagar',
-    'Explore academics at Vidhyapeeth Public School Karimnagar, including CBSE curriculum, inquiry-based learning, competency-based education, assessments and application-focused learning from Pre-Primary to Grade X.',
+    'Academics & Curriculum | Vidhyapeeth Public School Karimnagar',
+    'Explore academics at Vidhyapeeth Public School Karimnagar, including our curriculum, inquiry-based learning, competency-based education, assessments and application-focused learning from Pre-Primary to Grade X.',
   )
 
   return (
@@ -57,7 +57,7 @@ export default function Academics() {
         <AdmissionsBanner
           eyebrow="Admissions Open · Academic Year 2027–28"
           heading="Come See How Learning Happens at Vidhyapeeth."
-          body="Visit Vidhyapeeth Public School Karimnagar, meet our educators and experience how our CBSE academic programme combines strong foundations, inquiry-based learning, meaningful assessment and real-world application."
+          body="Visit Vidhyapeeth Public School Karimnagar, meet our educators and experience how our academic programme combines strong foundations, inquiry-based learning, meaningful assessment and real-world application."
           primaryLabel="Book a Campus Visit"
           primaryTo="/enquiry"
           secondaryLabel="Start an Admission Enquiry"

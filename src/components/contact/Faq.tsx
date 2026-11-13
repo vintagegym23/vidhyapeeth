@@ -7,7 +7,7 @@ const faqs = [
   },
   {
     q: 'Which curriculum framework is followed at Vidhyapeeth Karimnagar?',
-    a: 'We follow the CBSE (Central Board of Secondary Education) competency-based curriculum framework, affiliated under No. 3630436.',
+    a: 'We follow a competency-based curriculum framework that builds conceptual understanding, inquiry and real-world application.',
   },
   {
     q: 'Is school bus transportation available across Karimnagar?',

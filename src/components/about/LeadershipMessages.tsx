@@ -23,7 +23,7 @@ const leaders: Leader[] = [
     role: 'Principal',
     heading: 'Meaningful Learning Happens When Every Child Is Encouraged to Participate, Question and Grow.',
     message:
-      'Our classrooms are built around understanding, inquiry and active participation. We encourage students not only to answer questions, but also to ask them, discuss ideas, apply concepts and communicate their thinking with confidence. Alongside strong CBSE academics, our teachers focus on each child’s progress, character and well-being so that learning becomes both meaningful and lasting.',
+      'Our classrooms are built around understanding, inquiry and active participation. We encourage students not only to answer questions, but also to ask them, discuss ideas, apply concepts and communicate their thinking with confidence. Alongside strong academics, our teachers focus on each child’s progress, character and well-being so that learning becomes both meaningful and lasting.',
   },
 ]
 

@@ -5,7 +5,7 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from '../../data/contact'
 
 const metrics = [
   { value: '1:18', label: 'Educator-Student Guidance' },
-  { value: 'CBSE', label: 'Affil. No. 3630436' },
+  { value: 'NEP 2020', label: 'Aligned Learning' },
   { value: '100%', label: 'Holistic Development' },
 ]
 

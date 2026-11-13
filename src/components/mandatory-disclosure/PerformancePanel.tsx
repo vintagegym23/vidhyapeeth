@@ -19,7 +19,7 @@ export default function PerformancePanel() {
             </div>
           </div>
           <span className="absolute -top-4 -right-4 flex items-center gap-1 rounded-sm bg-accent px-4 py-1 text-sm font-bold text-[#705600] shadow-lg">
-            📜 100% CBSE Audit
+            📜 100% Compliance Audit
           </span>
         </div>
 
@@ -62,7 +62,7 @@ export default function PerformancePanel() {
             </table>
           </div>
           <p className="flex items-center gap-1 text-xs text-slate-500">
-            ℹ️ Verified against CBSE Saransh portal archive records.
+            ℹ️ Verified against official board examination records.
           </p>
         </div>
       </div>

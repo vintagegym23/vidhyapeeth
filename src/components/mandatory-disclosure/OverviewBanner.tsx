@@ -1,5 +1,5 @@
 const metrics = [
-  { value: 'CBSE 3630436', label: 'Affiliation Ref ID', icon: '🏫' },
+  { value: 'Reg. 1018/2013', label: 'Society Registration', icon: '🏫' },
   { value: 'Sec-5, NBC', label: 'Structural Clearance', icon: '🏗️' },
   { value: '100% Valid', label: 'SMC & PTA Quorum', icon: '👥' },
   { value: 'Class-A', label: 'Water & Sanitation Cert', icon: '💧' },

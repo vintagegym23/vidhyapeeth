@@ -51,7 +51,7 @@ export default function Hero() {
           <SocialLinks tone="dark" className="pt-1" />
           <p className="flex items-center gap-2 pt-2 text-xs text-footer-muted">
             <img src={logo} alt="" className="size-6 shrink-0 object-contain" />
-            CBSE Affiliated Senior Secondary Institution &bull; Affiliation No. 3630436 &bull;
+            Senior Secondary Institution &bull;
             Karimnagar
           </p>
         </div>

@@ -36,14 +36,14 @@ export default function CurriculumFramework() {
           <div className="flex items-center gap-2">
             <span className="size-2.5 rounded-full bg-accent" />
             <span className="font-display text-xs font-semibold tracking-[1.2px] text-slate-500 uppercase">
-              CBSE Curriculum at Vidhyapeeth
+              Curriculum at Vidhyapeeth
             </span>
           </div>
           <h2 className="font-display text-3xl font-extrabold tracking-tight text-brand sm:text-4xl lg:text-5xl">
             Strong Academic Foundations Built for Deeper Understanding
           </h2>
           <p className="text-base text-slate-600">
-            Our CBSE curriculum is designed to build conceptual clarity, essential subject knowledge
+            Our curriculum is designed to build conceptual clarity, essential subject knowledge
             and the confidence to use learning in different situations. Students are encouraged to
             explore ideas, ask questions, communicate their thinking and connect classroom concepts
             with real-life experiences.

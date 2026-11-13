@@ -14,7 +14,7 @@ export default function MinimalLayout() {
                 Vidhyapeeth Karimnagar
               </span>
               <span className="pt-1 font-sans text-[12px] font-semibold tracking-[1.2px] text-accent-dark uppercase">
-                CBSE Affiliation No. 3630436
+                Learning with Purpose
               </span>
             </span>
           </Link>
@@ -48,7 +48,7 @@ export default function MinimalLayout() {
           <div className="flex flex-wrap items-center justify-center gap-3 font-sans text-xs text-footer-muted sm:gap-6">
             <span className="flex items-center gap-1">
               <span className="size-2 rounded-full bg-accent" aria-hidden />
-              CBSE Affiliation No. 3630436
+              Karimnagar, Telangana
             </span>
             <span className="hidden opacity-40 sm:inline">•</span>
             <span>© {new Date().getFullYear()} Vidhyapeeth Karimnagar. All rights reserved.</span>

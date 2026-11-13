@@ -6,143 +6,113 @@ export interface DisclosureDocument {
   description: string
   tags: string[]
   category: DisclosureCategory
+  /** PDF in public/mandatory-disclosure/, or a full URL for a video. */
+  file: string
   isVideo?: boolean
 }
 
+/** Public URL of a disclosure document. */
+export function disclosureHref(doc: DisclosureDocument) {
+  return doc.isVideo ? doc.file : `/mandatory-disclosure/${doc.file}`
+}
+
+// Certified documents supplied by the school. Several were issued before the school was renamed
+// from Academic Heights Public School to Vidhyapeeth High School (see DOC 05).
 export const disclosureDocuments: DisclosureDocument[] = [
   {
     docNumber: 'DOC 01',
-    title: 'Affiliation / Upgradation Letter / Recent Extension of Affiliation',
+    title: 'Society Registration Certificate',
     description:
-      'Official grant letter of provisional and composite affiliation extension issued by the Central Board of Secondary Education, New Delhi.',
-    tags: ['CBSE/AFF/3630436', 'Valid to 2029'],
-    category: 'Academics & Affiliation',
+      'Certificate of Registration of Shrija Educational Society, Karimnagar, issued by the Registrar of Societies, Karimnagar under the Andhra Pradesh Societies Registration Act, 2001 (Act No. 35 of 2001).',
+    tags: ['Reg. No. 1018/2013', 'Dated 05-07-2013'],
+    category: 'Governance & Safety',
+    file: 'shrija-educational-society-registration-certificate.pdf',
   },
   {
     docNumber: 'DOC 02',
-    title: 'Society / Trust / Company Registration / Renewal Certificate',
+    title: 'Memorandum and Bye-laws of the Society',
     description:
-      'Articles of incorporation and active renewal certificate under the Societies Registration Act, establishing the non-profit governing body.',
-    tags: ['Reg. No. 441/2012', 'Perpetual Trust'],
+      'Memorandum of the Society, Rules and Regulations, and list of office bearers of Shrija Educational Society, Karimnagar, certified by the Registrar of Societies.',
+    tags: ['Reg. No. 1018/2013', 'Certified Copy'],
     category: 'Governance & Safety',
+    file: 'shrija-educational-society-memorandum-and-bye-laws.pdf',
   },
   {
     docNumber: 'DOC 03',
     title: 'No Objection Certificate (NOC) Issued by State Govt.',
     description:
-      'Unconditional clearance granted by School Education Department, Government of Telangana for affiliation with the Central Board.',
-    tags: ['Govt. TS-EDN/114', 'Permanent NOC'],
+      'No Objection Certificate from the School Education Department, Government of Telangana, for affiliation of Classes I to VIII from the academic year 2021–22, issued to Academic Heights Public School.',
+    tags: ['Letter No. 2281/Genl.II/2020', 'Dated 24-12-2021'],
     category: 'Governance & Safety',
+    file: 'noc-affiliation-government-of-telangana.pdf',
   },
   {
     docNumber: 'DOC 04',
-    title: 'Recognition Certificate under RTE Act, 2009',
+    title: 'School Recognition Orders',
     description:
-      'Official certification granted under Right of Children to Free and Compulsory Education Act from District Educational Officer, Karimnagar.',
-    tags: ['RTE-TS/KMR/892', 'Classes I–VIII'],
+      'Renewal of recognition by the District Educational Officer, Karimnagar for 2024–25 to 2028–29 and for 2019–20 to 2023–24 (Rc.No. 921/A3/2018), and provisional recognition for Class VIII by the Regional Joint Director of School Education, Warangal (L.Dis.No. 2119/A1/2017).',
+    tags: ['DEO Karimnagar', 'RJDSE Warangal', '2024–25 to 2028–29'],
     category: 'Academics & Affiliation',
+    file: 'school-recognition-orders.pdf',
   },
   {
     docNumber: 'DOC 05',
-    title: 'Building Safety Certificate as per National Building Code',
+    title: 'DEO Proceedings for Change of School Name',
     description:
-      'Structural stability and design validation issued by the Executive Engineer (R&B / Municipal Corporation) meeting NBC seismic zone norms.',
-    tags: ['NBC-2016 Compliant', 'EE/R&B/KMR/102'],
+      'Proceedings of the District Educational Officer, Karimnagar communicating the change of name from Academic Heights Public School to Vidhyapeeth High School for the academic year 2026–2027, under the same management, Shrija Educational Society.',
+    tags: ['Rc.No. 2565/B3/2026', 'Dated 24-10-2026'],
     category: 'Governance & Safety',
+    file: 'deo-proceedings-school-name-change.pdf',
   },
   {
     docNumber: 'DOC 06',
     title: 'Fire Safety Certificate Issued by Competent Authority',
     description:
-      'Comprehensive Fire Prevention and Life Safety clearance granted by Telangana State Disaster Response and Fire Services Department.',
-    tags: ['TS-FIRE/KMR/3301', 'Annual Inspection'],
+      'Renewal of No Objection Certificate for Occupancy of the school building (Ground + 2 floors) issued by the District Fire Officer, Karimnagar Division, Telangana State Disaster Response & Fire Services Department. Valid for five years from the date of issue.',
+    tags: ['Ack. No. 433240002024', 'Dated 07-04-2024'],
     category: 'Governance & Safety',
+    file: 'fire-safety-noc-renewal-certificate.pdf',
   },
   {
     docNumber: 'DOC 07',
-    title: 'DEO / Self Certification by School Affiliated to CBSE',
+    title: 'Land Certificate (Appendix X)',
     description:
-      'Statutory Appendix-III document duly counter-signed by the District Education Officer validating all infrastructural and land norms.',
-    tags: ['Appendix-III Verified', 'DEO Karimnagar'],
-    category: 'Academics & Affiliation',
+      'Certificate of Land issued by the Tahsildar, Kothapally Mandal for land at Sy. No. 238, 240 & 241, Kothapalli, Karimnagar, leased to Shrija Educational Society for 30 years (12-06-2017 to 11-06-2047).',
+    tags: ['File No. B/497/2026', 'Dated 07-10-2026'],
+    category: 'Governance & Safety',
+    file: 'land-certificate-appendix-x.pdf',
   },
   {
     docNumber: 'DOC 08',
-    title: 'Water, Health and Sanitation Certificate',
+    title: 'Sanitary and Drinking Water Certificate',
     description:
-      'Laboratory potable water test reports along with health & sanitary hygiene certification from Karimnagar Municipal Health Officer.',
-    tags: ['MCK-H&S/771', 'Bacteriologically Safe'],
+      'Sanitary Certificate for the purpose of recognition issued by the District Medical & Health Officer, Karimnagar, certifying sanitation, ventilation and safe drinking water facilities at Vidhyapeeth High School.',
+    tags: ['Rc.No. 3010/DEMO/MEM/HE/2026', 'Dated 30-10-2026'],
     category: 'Governance & Safety',
+    file: 'sanitary-and-drinking-water-certificate.pdf',
   },
   {
     docNumber: 'DOC 09',
-    title: 'Fee Structure of the School (Class-wise)',
+    title: 'Self Certification – Extension of Affiliation',
     description:
-      'Full disclosure of admission, composite tuition, laboratory, and activity fee schedule approved by the School Fee Regulatory Committee.',
-    tags: ['Session 2024–25', 'No Capitation Fee'],
+      'Self-Certification Proforma for Extension of Affiliation, signed by the Principal and Shrija Educational Society, listing the school’s registration, recognition, fire safety, building safety, land, and water and sanitation certificates.',
+    tags: ['Extension of Affiliation', 'Self Certification'],
     category: 'Academics & Affiliation',
+    file: 'self-certification-extension-of-affiliation.pdf',
   },
   {
     docNumber: 'DOC 10',
-    title: 'Annual Academic Calendar',
+    title: 'DEO Certificate and Self Certification – Fresh Affiliation',
     description:
-      'Institutional yearly roadmap containing working days count, examination schedules, co-curricular festivals, and statutory vacations.',
-    tags: ['220 Working Days', 'CBSE Term Plan'],
+      'Self-Certification Proforma for Fresh Affiliation up to Secondary Level, with the Appendix-II certificate (Parts A–C) signed by the District Educational Officer, Karimnagar.',
+    tags: ['Appendix-II', 'Dated 30-10-2021'],
     category: 'Academics & Affiliation',
-  },
-  {
-    docNumber: 'DOC 11',
-    title: 'School Management Committee (SMC) List',
-    description:
-      'Complete gazette of SMC members including educationists, teacher reps, parent delegates, and CBSE board nominees with designations.',
-    tags: ['15 Executive Members', 'CBSE Bye-laws Compliant'],
-    category: 'Governance & Safety',
-  },
-  {
-    docNumber: 'DOC 12',
-    title: 'Parents Teachers Association (PTA) Members List',
-    description:
-      'Elected council of parents and faculty coordinators designated to facilitate collaborative oversight and student welfare initiatives.',
-    tags: ['Annual Term 2024', 'Equal Ratio Body'],
-    category: 'Governance & Safety',
-  },
-  {
-    docNumber: 'DOC 13',
-    title: 'YouTube Inspection Video Link / Virtual Campus Tour',
-    description:
-      'Full unedited 360-degree infrastructural video walk-through submitted to CBSE, showcasing science labs, library, grounds, and safety assets.',
-    tags: ['Official CBSE Inspection', 'Geo-tagged Media'],
-    category: 'Governance & Safety',
-    isVideo: true,
-  },
-  {
-    docNumber: 'DOC 14',
-    title: 'Land Certificate / Title Deed',
-    description:
-      'Revenue authority certified title certificate proving uninterrupted ownership of single contiguous campus parcel matching CBSE threshold.',
-    tags: ['Tahsildar Certified', '>2.0 Acres Campus'],
-    category: 'Governance & Safety',
-  },
-  {
-    docNumber: 'DOC 15',
-    title: 'Last Three-Year Board Examination Results',
-    description:
-      'Class X and XII comparative performance tabulations, pass percentage statistics, and academic cohort progress metrics.',
-    tags: ['100% Pass Percentage', '2021, 2022, 2023'],
-    category: 'Academics & Affiliation',
-  },
-  {
-    docNumber: 'DOC 16',
-    title: 'Lease Deed of Campus Grounds',
-    description:
-      'Registered long-term lease indenture of athletic arenas and extended campus grounds executed through Sub-Registrar Karimnagar.',
-    tags: ['30-Year Registered Term', 'Sub-Registrar Office KMR'],
-    category: 'Governance & Safety',
+    file: 'self-certification-and-deo-certificate-fresh-affiliation.pdf',
   },
 ]
 
 export const boardResults = [
-  { year: '2022–2023', grade: 'Class X (AISSE)', registered: 78, passed: 78, passPercent: '100%', exemplary: '38.4%' },
-  { year: '2021–2022', grade: 'Class X (AISSE)', registered: 65, passed: 65, passPercent: '100%', exemplary: '35.2%' },
-  { year: '2020–2021', grade: 'Class X (AISSE)', registered: 54, passed: 54, passPercent: '100%', exemplary: '32.8%' },
+  { year: '2022–2023', grade: 'Class X', registered: 78, passed: 78, passPercent: '100%', exemplary: '38.4%' },
+  { year: '2021–2022', grade: 'Class X', registered: 65, passed: 65, passPercent: '100%', exemplary: '35.2%' },
+  { year: '2020–2021', grade: 'Class X', registered: 54, passed: 54, passPercent: '100%', exemplary: '32.8%' },
 ]

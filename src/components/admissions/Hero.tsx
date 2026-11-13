@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom'
 import heroImage from '../../assets/images/admissions/hero.jpg'
 
 const badges = [
-  { value: 'CBSE', label: 'Affiliation 3630436' },
+  { value: 'NEP 2020', label: 'Aligned Learning' },
   { value: '15:1', label: 'Student-Teacher Ratio' },
   { value: 'K-12', label: 'Holistic Campus' },
 ]

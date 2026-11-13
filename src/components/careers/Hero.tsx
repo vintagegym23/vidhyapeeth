@@ -5,7 +5,7 @@ import heroChip from '../../assets/images/careers/hero-chip.jpg'
 const stats = [
   { value: '1:18', label: 'Educator to Pupil Ratio' },
   { value: '100+', label: 'Faculty Workshops / Yr' },
-  { value: 'CBSE', label: 'Pedagogical Framework' },
+  { value: 'NEP 2020', label: 'Pedagogical Framework' },
 ]
 
 export default function Hero() {
@@ -25,7 +25,7 @@ export default function Hero() {
           </h1>
           <p className="max-w-xl text-lg text-slate-600">
             Join a community of dedicated educators and visionary school administrators fostering pedagogical
-            innovation in a nurturing, CBSE-aligned academic ecosystem in Karimnagar.
+            innovation in a nurturing academic ecosystem in Karimnagar.
           </p>
           <div className="flex flex-wrap gap-4 pt-2">
             <a

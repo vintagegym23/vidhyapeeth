@@ -32,7 +32,7 @@ export default function About() {
         <AdmissionsBanner
           eyebrow="Admissions Open for Academic Year 2027–28"
           heading="Come See How Learning Happens at Vidhyapeeth."
-          body="Choosing a school is an important decision. Visit Vidhyapeeth Karimnagar, meet our educators, explore the campus and understand how we combine strong CBSE academics with inquiry, communication, creativity and character development."
+          body="Choosing a school is an important decision. Visit Vidhyapeeth Karimnagar, meet our educators, explore the campus and understand how we combine strong academics with inquiry, communication, creativity and character development."
           primaryLabel="Book a Campus Visit"
           primaryTo="/enquiry"
           secondaryLabel="Start an Admission Enquiry"
@@ -46,7 +46,7 @@ export default function About() {
           }
           footerNote={
             <>
-              <span>CBSE Affiliation No. 3630436 &middot; Karimnagar, Telangana</span>
+              <span>Karimnagar, Telangana</span>
               <span>
                 Call:{' '}
                 <a href={PHONE_HREF} className="hover:text-white hover:underline">

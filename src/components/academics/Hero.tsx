@@ -5,7 +5,7 @@ const stats = [
   { value: '24–25', label: 'Average Class Size' },
   { value: 'CBE', label: 'Competency-Based Learning' },
   { value: 'FNAT', label: 'Fortnightly Academic Assessment' },
-  { value: 'Pre-Primary–Grade X', label: 'CBSE Learning Journey' },
+  { value: 'Pre-Primary–Grade X', label: 'Learning Journey' },
 ]
 
 export default function Hero() {
@@ -15,17 +15,17 @@ export default function Hero() {
         <div className="flex flex-col items-start gap-4">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#dfe8ff] px-3 py-1 text-xs font-semibold text-brand">
             <span className="size-2 rounded-full bg-accent" />
-            CBSE Academics &middot; Vidhyapeeth Karimnagar
+            Academics &middot; Vidhyapeeth Karimnagar
           </span>
           <h1 className="font-display text-3xl leading-snug font-bold text-brand sm:text-4xl lg:text-5xl lg:leading-tight">
-            CBSE Learning That Builds Understanding, Inquiry and Application
+            Learning That Builds Understanding, Inquiry and Application
           </h1>
           <p className="font-display text-xl font-bold text-brand">
             Learn. Explore.{' '}
             <span className="text-accent-dark underline decoration-accent decoration-4 underline-offset-4">Grow.</span>
           </p>
           <p className="max-w-xl text-base leading-relaxed text-slate-600">
-            At Vidhyapeeth Public School Karimnagar, our CBSE curriculum blends strong conceptual
+            At Vidhyapeeth Public School Karimnagar, our curriculum blends strong conceptual
             foundations with inquiry-based and competency-based learning, so students understand
             deeply and apply what they learn with confidence.
           </p>
@@ -59,8 +59,8 @@ export default function Hero() {
           <div className="absolute right-4 bottom-6 flex max-w-[220px] items-center gap-2 rounded-lg bg-white/95 p-3 shadow-lg backdrop-blur">
             <span className="flex size-9 shrink-0 items-center justify-center rounded-sm bg-brand text-white">&#127891;</span>
             <div>
-              <p className="text-xs font-bold text-brand">CBSE Affiliation</p>
-              <p className="text-[11px] text-slate-500">Competency-Based Standards</p>
+              <p className="text-xs font-bold text-brand">Competency-Based</p>
+              <p className="text-[11px] text-slate-500">Learning Standards</p>
             </div>
           </div>
         </div>

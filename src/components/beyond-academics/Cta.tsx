@@ -19,7 +19,7 @@ export default function Cta() {
               Empowering Every Student <span className="text-accent-light">Beyond Textbooks.</span>
             </h2>
             <p className="text-base leading-relaxed text-footer-muted">
-              Give your child the balance of rigorous CBSE academics, national sports training,
+              Give your child the balance of rigorous academics, national sports training,
               entrepreneurship incubation, and rooted moral leadership at Vidhyapeeth Karimnagar,
               Karimnagar.
             </p>
@@ -45,7 +45,7 @@ export default function Cta() {
             </a>
             <p className="pt-1 text-sm text-footer-muted">Monday – Saturday, 8:00 AM – 2:00 PM</p>
             <div className="mt-5 flex items-center justify-between border-t border-white/15 pt-4 text-xs text-accent-light">
-              <span>CBSE Affiliation: 3630436</span>
+              <span>Karimnagar, Telangana</span>
             </div>
           </div>
         </div>
